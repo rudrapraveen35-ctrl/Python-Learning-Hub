@@ -1,0 +1,10 @@
+test_auth (__main__.Tests.test_auth) ... ok
+test_bank (__main__.Tests.test_bank) ... ok
+test_course_examples (__main__.Tests.test_course_examples) ... ok
+test_gui (__main__.Tests.test_gui) ... ok
+test_progress_and_certificates (__main__.Tests.test_progress_and_certificates) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.231s
+
+OK

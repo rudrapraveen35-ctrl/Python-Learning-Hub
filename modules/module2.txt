@@ -1,0 +1,13 @@
+If statements|An if statement executes its block only when its condition is true.|if 8 > 3:\n    print('Greater')
+If-else|An else block runs when the preceding if condition is false.|n = 4\nif n % 2 == 0:\n    print('Even')\nelse:\n    print('Odd')
+Elif|Elif tests another condition when previous conditions fail.|n=0\nif n>0: print('Positive')\nelif n==0: print('Zero')\nelse: print('Negative')
+For loops|A for loop iterates through items in an iterable.|for n in range(3):\n    print(n)
+While loops|A while loop repeats while its condition remains true.|n=3\nwhile n>0:\n    print(n)\n    n-=1
+Break|Break terminates the nearest enclosing loop immediately.|for i in range(5):\n    if i==3: break\n    print(i)
+Continue|Continue skips the remainder of the current loop iteration.|for i in range(5):\n    if i==2: continue\n    print(i)
+Functions|A function groups reusable instructions under a name defined using def.|def greet():\n    print('Hello')\ngreet()
+Parameters|Parameters are names that receive arguments when a function is called.|def square(n):\n    print(n*n)\nsquare(5)
+Return values|Return exits a function and passes a result to its caller.|def add(a,b):\n    return a+b\nprint(add(2,3))
+Default arguments|Default parameter values are used when a caller omits an argument.|def greet(name='Student'):\n    print(name)\ngreet()
+Lambda|A lambda creates a small anonymous function containing one expression.|double=lambda x:x*2\nprint(double(4))
+Recursion|A recursive function calls itself and needs a terminating base case.|def factorial(n):\n    return 1 if n<=1 else n*factorial(n-1)\nprint(factorial(5))
